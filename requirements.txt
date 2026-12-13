@@ -1,1 +1,5 @@
 Django==6.1.4
+pysqlite3-binary>=0.4.10
+whitenoise
+
+printf '\n' >> requirements.txt
